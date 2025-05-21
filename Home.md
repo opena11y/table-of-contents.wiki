@@ -2,6 +2,8 @@
 * Add advanced options
   * Accessible name
   * Keyboard support
-* Stlying
+* Styling
   * Add support for light-dark colors
-  * Add support for 
+  * Add support for contrast themes (Windows)
+* Documentation
+
