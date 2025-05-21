@@ -5,5 +5,6 @@
 * Styling
   * Add support for light-dark colors
   * Add support for contrast themes (Windows)
+* More information button
 * Documentation
 
