@@ -3,7 +3,10 @@
   * Accessible name
   * Keyboard support
   * Keyboard focus styling
-* Accessible names 
+* Accessible names
+* Link Grid
+  * sorting by columns
+  * Navigating to headings
 * Link types:
   * Int: Internal
   * Ext: External
