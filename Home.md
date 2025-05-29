@@ -20,7 +20,7 @@
   * Add support for light-dark colors
   * Add support for contrast themes (Windows)
 
-## TO DOs for 1.1
+## To Do for 1.1
 * Add advanced options
   * Accessible name
   * Keyboard support
