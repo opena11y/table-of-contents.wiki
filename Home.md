@@ -3,13 +3,11 @@
 * Link Grid
   * sorting by columns
   * Navigating to headings
-
+* More information button
+* Highlight improvements
   * When page is loaded or relaoded
   * Switching tabs
   * When the same page is updated
-* More information button
-* Highlight improvements
-  * Persistent when page is updated
 * Documentation
 
 ## Completed
