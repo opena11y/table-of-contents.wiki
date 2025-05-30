@@ -3,12 +3,7 @@
 * Link Grid
   * sorting by columns
   * Navigating to headings
-* Link types:
-  * Int: Internal
-  * Ext: External
-  * SD: Same domain
-  * SSD: Same sub-domain
-* Updating highlight
+
   * When page is loaded or relaoded
   * Switching tabs
   * When the same page is updated
@@ -19,6 +14,12 @@
 * Styling
   * Add support for light-dark colors
   * Add support for contrast themes (Windows)
+* Link types:
+  * Int: Internal
+  * Ext: External
+  * SD: Same domain
+  * SSD: Same sub-domain
+* Updating highlight
 
 ## To Do for 1.1
 * Add advanced options
