@@ -8,6 +8,8 @@
   * Switching tabs
   * When the same page is updated
 * More information button
+* Highlight improvements
+  * Persistent when page is updated
 * Documentation
 
 ## Completed
@@ -19,7 +21,6 @@
   * Ext: External
   * SD: Same domain
   * SSD: Same sub-domain
-* Updating highlight
 
 ## To Do for 1.1
 * Add advanced options
