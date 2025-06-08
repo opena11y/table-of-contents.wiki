@@ -1,8 +1,5 @@
 ## To Do for 1.0
-* Accessible names
-* Link Grid
-  * sorting by columns
-  * Navigating to headings
+
 * More information button
 * Documentation
 
@@ -19,6 +16,10 @@
   * When page is loaded or relaoded
   * Switching tabs
   * When the same page is updated
+* Accessible names
+* Link Grid
+  * sorting by columns
+  * Navigating to headings
 
 ## To Do for 1.1
 * Add advanced options
