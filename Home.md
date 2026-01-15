@@ -1,9 +1,13 @@
-## To Do for 1.0
+## To Do for 1.2
+* Updating extension CSS to use CSS variables instead of SASS
+* Update documentation to use opena11y.css style sheet
+* Reorganize documentation
+* Update highlighting to support highlight all button and to not pollute DOM with index information 
 
-* More information button
-* Documentation
 
 ## Completed
+* More information button
+* Documentation
 * Styling
   * Add support for light-dark colors
   * Add support for contrast themes (Windows)
